@@ -1,3 +1,5 @@
+/**npx tsx boolean.ts */
+
 function printSection(title: string): void {
     console.log(`\n=== ${title} ===`);
 }
@@ -99,3 +101,45 @@ printTruthyAndFalsyValues();
 printLogicalOperations();
 printConditionalExamples();
 printBooleanObjectPropertiesAndMethods();
+
+/**Output:
+ * 
+ * 
+ * === Boolean primitive and type annotation ===
+Logged in: true
+Email verified: true
+Can open account: true
+
+=== Truthy and falsy conversions ===
+Boolean(false): false
+Boolean(zero): false
+Boolean(empty string): false
+Boolean(null): false
+Boolean(undefined): false
+Boolean(NaN): false
+Boolean("available"): true
+!!(form value): true
+
+=== Logical operations ===
+Paid AND in stock: false
+Paid OR in stock: true
+NOT paid: false
+
+=== Conditionals ===
+Age check: You are an adult.
+Shipping: Free shipping
+
+=== Boolean object, properties, and methods ===
+Boolean.length: 1
+Boolean.name: Boolean
+typeof Boolean.prototype: object
+Boolean.prototype.constructor is Boolean: true
+Consent inherits from Boolean.prototype: true
+Consent toString(): true
+Consent valueOf(): true
+valueOf() returns a primitive: true
+Consent toLocaleString(): true
+A Boolean object wrapping false is truthy: true
+Its wrapped primitive value: false
+ * 
+ */
