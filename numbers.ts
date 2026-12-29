@@ -91,6 +91,12 @@ function printNumberInstanceMethods(value: number): void {
 
     /** Returns the underlying primitive number value. */
     console.log("valueOf():", value.valueOf());
+
+    /**
+     * const wrapped = new Number(42);
+
+      console.log(wrapped.valueOf()); // 42 (a number primitive)
+     */
 }
 
 /** Prints examples of Number's static validation and parsing methods. */
@@ -123,3 +129,35 @@ printNumberProperties();
 printPrototypeAndConstructorExample();
 printNumberInstanceMethods(123.456);
 printNumberStaticMethods();
+/*
+Output: 
+
+Number properties
+Number.EPSILON: 2.220446049250313e-16
+Number.MAX_SAFE_INTEGER: 9007199254740991
+Number.MAX_VALUE: 1.7976931348623157e+308
+Number.MIN_SAFE_INTEGER: -9007199254740991
+Number.MIN_VALUE: 5e-324
+Number.NaN: NaN
+Number.NEGATIVE_INFINITY: -Infinity
+Number.POSITIVE_INFINITY: Infinity
+typeof Number.prototype: object
+Number.prototype.constructor.name: Number
+
+Number instance methods
+toExponential(2): 1.23e+2
+toFixed(2): 123.46
+toLocaleString(en-US): 123.46
+toPrecision(6): 123.456
+toString(): 123.456
+valueOf(): 123.456
+
+Number static methods
+Number.isFinite(123.456): true
+Number.isInteger(123): true
+Number.isNaN(Number.NaN): true
+Number.isSafeInteger(Number.MAX_SAFE_INTEGER): true
+Number.parseFloat("3.14px"): 3.14
+Number.parseInt("42px", 10): 42
+
+*/
