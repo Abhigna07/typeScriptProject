@@ -106,6 +106,13 @@ String indexes refer to UTF-16 code units. Negative values behave differently de
 | `charCodeAt()` | A negative index is out of range and returns `NaN`. | `"banana".charCodeAt(-1)` returns `NaN`. |
 | `codePointAt()` and `string[index]` | A negative index is out of range and returns `undefined`. | `"banana".codePointAt(-1)` returns `undefined`. |
 
+
+
+| Case | `slice()` | `substring()` |
+| --- | --- | --- |
+| Negative index | Counts backward from the end | Treats it as `0` |
+| Start greater than end | Returns `""` | Swaps the indexes |
+
 **Static String Methods**
 
 Call these methods on `String`, not on a string value:
