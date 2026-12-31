@@ -540,11 +540,13 @@ const deliveryStatus = "Order shipped";
 console.log("Has shipped:", deliveryStatus.includes("shipped")); // Output: Has shipped: true
 console.log("Has delivered:", deliveryStatus.includes("delivered")); // Output: Has delivered: false
 console.log("Has Order from index 1:", deliveryStatus.includes("Order", 1)); // Output: Has Order from index 1: false
+console.log("Has Order from negative position:", deliveryStatus.includes("Order", -1)); // Output: Has Order from negative position: true
 console.log("Has Shipped with uppercase S:", deliveryStatus.includes("Shipped")); // Output: Has Shipped with uppercase S: false
 
 // Output: Has shipped: true
 // Output: Has delivered: false
 // Output: Has Order from index 1: false
+// Output: Has Order from negative position: true
 // Output: Has Shipped with uppercase S: false
 
 /**
