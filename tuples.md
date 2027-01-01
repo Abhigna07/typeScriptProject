@@ -353,8 +353,19 @@ The output of the above code is as follows −
 Name: John, Age: 32
 ```
 
+**Note: Mutating Methods and Tuple Types**
 
+TypeScript checks a direct assignment against the type of the specific tuple position. However, mutating array methods do not check whether every changed position retains its declared type:
 
+```typescript
+const pair: [number, string] = [10, "hello"];
+
+// pair[0] = "world"; // Error: index 0 must be a number
+pair.fill("world");   // Allowed: string is one of the tuple's element types
+console.log(pair);    // ["world", "world"]
+```
+
+TypeScript still treats `pair[0]` as a `number`, even though it is a string at runtime. Similarly, `copyWithin()` and `splice()` can place values in positions with incompatible declared types. Use a `readonly` tuple to prevent these mutations through the tuple reference.
 
 
 
